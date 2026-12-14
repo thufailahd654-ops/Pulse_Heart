@@ -204,7 +204,7 @@ const Mode MODE = MODE_SIM;   // MODE_SIM, MODE_CAL or MODE_REAL
 ### Uploading
 
 1. Install the two libraries from the [Software](#software) section.
-2. Open [`firmware/pulseHeart/pulseHeart.ino`](firmware/pulseHeart/pulseHeart.ino), choose **ESP32 Dev Module** and set `MODE` at the top of the sketch.
+2. Open [`/pulseHeart.ino`](firmware/pulseHeart/pulseHeart.ino), choose **ESP32 Dev Module** and set `MODE` at the top of the sketch.
 3. Connect the ESP32 with a data-capable USB cable, select the port under **Tools → Port**, and click **Upload**.
 4. Open Serial Monitor at **115200 baud** to see the startup checks and the address of the dashboard.
 
